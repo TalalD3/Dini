@@ -1,0 +1,27 @@
+# Render Blueprint — deploys Dini as an always-on Node web service.
+# In Render: New > Blueprint > connect this GitHub repo. Set the secret env vars
+# (marked sync:false) in the dashboard after the first deploy.
+services:
+  - type: web
+    name: dini
+    runtime: node
+    # The embedding model + corpora need memory — Free/Starter (512MB) will OOM.
+    # Standard is 2GB. Also keeps the process warm (no serverless cold reloads).
+    plan: standard
+    region: frankfurt
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm run build
+    startCommand: pnpm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DEFAULT_AI_PROVIDER
+        value: gemini
+      # Secrets — set these in the Render dashboard (never commit real keys):
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false

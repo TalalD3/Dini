@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "ar-tafsir-al-mukhtasar",
+    "name": "المختصر في التفسير",
+    "language": "ar",
+    "count": 6236
+  },
+  {
+    "slug": "ar-tafsir-as-saadi",
+    "name": "تفسير السعدي",
+    "language": "ar",
+    "count": 6236
+  },
+  {
+    "slug": "ar-tafsir-ibn-kathir",
+    "name": "تفسير ابن كثير",
+    "language": "ar",
+    "count": 6236
+  },
+  {
+    "slug": "en-tafsir-al-mukhtasar",
+    "name": "Al-Mukhtasar (English)",
+    "language": "en",
+    "count": 6236
+  },
+  {
+    "slug": "en-tafisr-ibn-kathir",
+    "name": "Tafsir Ibn Kathir (English)",
+    "language": "en",
+    "count": 6236
+  }
+]

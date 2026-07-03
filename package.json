@@ -1,0 +1,34 @@
+{
+  "name": "dini",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build:quran": "node scripts/build-quran-index.mjs",
+    "build:embeddings": "node scripts/build-quran-embeddings.mjs",
+    "build:hadith": "node scripts/build-hadith-corpus.mjs",
+    "build:hadith-embeddings": "node scripts/build-hadith-embeddings.mjs",
+    "build:tafsir": "node scripts/build-tafsir-corpus.mjs",
+    "build:adhkar": "node scripts/build-adhkar.mjs",
+    "build:geo": "node scripts/build-geo.mjs",
+    "eval": "node scripts/eval-retrieval.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "lucide-react": "^0.468.0",
+    "next": "^15.0.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.0.4",
+    "typescript": "^5.7.2"
+  }
+}

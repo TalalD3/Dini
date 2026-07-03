@@ -1,0 +1,45 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dini">
+  <defs>
+    <linearGradient id="diniGold" x1="120" y1="78" x2="390" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2D275"/>
+      <stop offset="0.45" stop-color="#D8A93A"/>
+      <stop offset="1" stop-color="#9F731C"/>
+    </linearGradient>
+    <filter id="softDepth" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#4D3208" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g fill="none" stroke="url(#diniGold)" stroke-linecap="round" stroke-linejoin="round" filter="url(#softDepth)">
+    <path
+      d="M100 335C62 295 59 223 92 165C126 104 189 68 262 70C340 72 405 116 433 182C454 233 448 297 417 343"
+      stroke-width="29"
+    />
+    <path
+      d="M114 392C154 430 212 448 277 441C343 434 396 398 426 346"
+      stroke-width="29"
+    />
+    <path
+      d="M82 246C51 319 95 379 178 353C236 335 240 267 278 272C302 275 300 338 353 329C386 323 413 292 437 268"
+      stroke-width="34"
+    />
+    <path
+      d="M354 185C389 204 415 225 438 260C393 308 352 337 320 326"
+      stroke-width="34"
+    />
+    <path
+      d="M296 174C319 202 328 232 320 267"
+      stroke-width="28"
+    />
+    <path
+      d="M223 272C186 279 175 257 192 232C210 206 252 184 271 210C284 228 285 266 296 286"
+      stroke-width="34"
+    />
+  </g>
+
+  <g fill="url(#diniGold)" filter="url(#softDepth)">
+    <path d="M243 107L275 128L254 161L222 140Z"/>
+    <path d="M259 356L287 324L320 352L292 384Z"/>
+    <path d="M307 352L335 322L366 350L338 381Z"/>
+  </g>
+</svg>
